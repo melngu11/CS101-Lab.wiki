@@ -7,5 +7,5 @@
 ## Results:
 ![](https://github.com/melngu11/CS101-Lab/blob/main/Results/Assignment%207/Fuel_Economy_Output_Terminal.png)
 
-##Output File Example for Vehicles.txt file:
+## Output File Example for Vehicles.txt file:
 ![](https://github.com/melngu11/CS101-Lab/blob/main/Results/Assignment%207/Vehicles_Output_Sample_80mpg.png)
